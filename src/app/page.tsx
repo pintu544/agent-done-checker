@@ -56,6 +56,9 @@ export default function Home({ searchParams }: PageProps<"/">) {
               </li>
             </ul>
           </a>
+          <p className="mt-5 text-sm text-zinc-600 dark:text-zinc-400">
+            Watch it happen: <a className="adc-link font-medium" href="https://www.youtube.com/watch?v=_bCL_1YIeV0">the 1:51 demo video</a>
+          </p>
         </section>
 
         <section className="border-t border-zinc-200 pt-10 pb-12 sm:pt-14 dark:border-zinc-800">

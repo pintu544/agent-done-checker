@@ -10,6 +10,8 @@
 
 Live demo: [Agent Done Checker](https://agent-done-checker.vercel.app)
 
+Demo video: [Watch the genuine catch on YouTube](https://www.youtube.com/watch?v=_bCL_1YIeV0) (1:51)
+
 Slices 1–3 are done:
 
 - Slice 1 shipped the core check pipeline.
