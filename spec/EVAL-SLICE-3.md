@@ -30,7 +30,7 @@ Stripe facts established first (via the Stripe API, test mode):
   the account is `we_1URvn3…` → `https://tokentrace-api.azurewebsites.net/api/webhooks/stripe`
   (a different project). The stored `STRIPE_WEBHOOK_SECRET` (whsec_…)
   therefore cannot be verified against any endpoint from the API —
-  **dashboard step for Pintu:** create a webhook endpoint for
+  **dashboard step for the maintainer:** create a webhook endpoint for
   `https://agent-done-checker.vercel.app/api/stripe/webhook` (events
   `checkout.session.completed`, `customer.subscription.deleted`) and put
   its signing secret into Doppler + Vercel as STRIPE_WEBHOOK_SECRET.
@@ -187,7 +187,7 @@ deterministic C1–C4 rules are unregressed by the slice change.
 - M4 — untracked files are invisible to `git diff`.
 - Vercel 60s budget for large checks untested on production (the
   production pipeline for large checks is still unverified).
-- Live GitHub sign-in is now VERIFIED (27 Nov ~12:54 IST, jm251 —
+- Live GitHub sign-in is now VERIFIED (27 Nov ~12:54 IST, maintainer —
   parent agent's run, recorded in TASKS.md T-2.1); the OAuth app + env
   are no longer a Slice 3 blocker.
 - The fef505cd residual above (model not crediting present evidence).

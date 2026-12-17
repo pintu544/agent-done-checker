@@ -1,10 +1,10 @@
 # GRILL — Agent Done Checker
 **Picked 27 Nov 2026** (research + Codex scoring both ranked it #1: research 7.5/10, Codex 7.0/10).
 Research: `~/workspace/project-ideas/next-build-research-2026-11-26.md`.
-Status: **LOCKED — Pintu answered "Yes to All" 27 Nov 2026 ~08:45 IST, then ordered "Build with codex cli".**
+Status: **LOCKED — the maintainer answered "Yes to All" 27 Nov 2026 ~08:45 IST, then ordered "Build with codex cli".**
 
 ## Q1 — Input: how does the checker learn what the agent claimed?
-**Locked:** Agent-agnostic v1. The user pastes the agent's plan/claim text (or drops a transcript file) and points at a repo. The checker reads the git diff and runs the tests itself. First native integration: Codex session-log parsing, since Pintu dogfoods Codex daily.
+**Locked:** Agent-agnostic v1. The user pastes the agent's plan/claim text (or drops a transcript file) and points at a repo. The checker reads the git diff and runs the tests itself. First native integration: Codex session-log parsing, since the maintainer dogfoods Codex daily.
 
 ## Q2 — Verdict model: what does a check conclude?
 **Locked:** Per-claim verdict — Verified / Partial / Unverified / Contradicted — plus one overall score (verified claims / total claims). A claim is Verified only when the diff shows the change AND the relevant test passes on a re-run.
@@ -16,7 +16,7 @@ Status: **LOCKED — Pintu answered "Yes to All" 27 Nov 2026 ~08:45 IST, then or
 **Locked:** Next.js web dashboard (verdict report + check history) plus a small CLI that collects evidence from a repo and uploads it. GitHub PR check deferred to v2.
 
 ## Q5 — Stack and hosting
-**Locked:** Next.js + TypeScript on Vercel, PostgreSQL on Neon (same as AgentShelf), Stripe for Team $20/mo, Resend for email. This is the rival agentchecker.ai's listed stack exactly, and Pintu's own.
+**Locked:** Next.js + TypeScript on Vercel, PostgreSQL on Neon (same as AgentShelf), Stripe for Team $20/mo, Resend for email. This is the rival agentchecker.ai's listed stack exactly, and the maintainer's own.
 
 ## Q6 — MVP scope: what is explicitly in and out?
 **Locked in:** one repo, one branch/task per check; claim extraction from pasted plan/transcript; diff analysis; test re-run; verdict report + history.

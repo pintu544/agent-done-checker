@@ -16,7 +16,7 @@ if (!url || !userId) {
 }
 
 const dopplerOut = execFileSync("python3",
-  ["/home/hatch/workspace/custom-connectors/custom.doppler/bin/doppler.py", "get",
+  ["workspace/custom-connectors/custom.doppler/bin/doppler.py", "get",
    "--project", "muse", "--config", "dev", "STRIPE_WEBHOOK_SECRET"],
   { encoding: "utf8" });
 const secret = JSON.parse(dopplerOut).value.raw;
@@ -46,7 +46,7 @@ const bad = await fetch(url, {
 });
 console.log(`bad signature -> ${bad.status} ${await bad.text()}`);
 
-const envFile = readFileSync("/home/hatch/workspace/agent-done-checker/.env.local", "utf8");
+const envFile = readFileSync("workspace/agent-done-checker/.env.local", "utf8");
 const databaseUrl = envFile.match(/^DATABASE_URL=(.+)$/m)[1].trim().replace(/^["']|["']$/g, "");
 const sql = neon(databaseUrl);
 const [row] = await sql.query(

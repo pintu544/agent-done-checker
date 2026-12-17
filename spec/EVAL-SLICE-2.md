@@ -118,6 +118,6 @@ are considered before lockfiles.
 - Extraction dropped 2/10 items on the T-2.2 plan (recall gap, known).
 - The 3 dogfood Partials are all behaviour/absence claims — the engine
   cannot Verify what the diff cannot show; Partial is the honest verdict.
-- Live GitHub handshake still unverified (no OAuth app — Pintu's step,
+- Live GitHub handshake still unverified (no OAuth app — the maintainer's step,
   see TASKS.md T-2.1); the usage line on `/checks` is only visible when
   signed in, so it could not be screenshot-verified without a session.

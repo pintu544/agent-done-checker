@@ -7,7 +7,7 @@ import { randomUUID } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { neon } from "@neondatabase/serverless";
 
-const envFile = readFileSync("/home/hatch/workspace/agent-done-checker/.env.local", "utf8");
+const envFile = readFileSync("workspace/agent-done-checker/.env.local", "utf8");
 const databaseUrl = envFile.match(/^DATABASE_URL=(.+)$/m)[1].trim().replace(/^["']|["']$/g, "");
 const sql = neon(databaseUrl);
 

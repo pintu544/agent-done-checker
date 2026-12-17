@@ -3,7 +3,7 @@
 import { readFileSync } from "node:fs";
 import { neon } from "@neondatabase/serverless";
 
-const envFile = readFileSync("/home/hatch/workspace/agent-done-checker/.env.local", "utf8");
+const envFile = readFileSync("workspace/agent-done-checker/.env.local", "utf8");
 const match = envFile.match(/^DATABASE_URL=(.+)$/m);
 if (!match) throw new Error("DATABASE_URL not found in .env.local");
 const databaseUrl = match[1].trim().replace(/^"(.*)"$/, "$1").replace(/^'(.*)'$/, "$1");

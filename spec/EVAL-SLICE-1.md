@@ -81,7 +81,7 @@ Verified. One claim ("Verified live against experiment 590") is Unverified.
    also recorded a failing build (0/0/0) for the same reason; re-run with
    the fix, the build passes ("Compiled successfully").
 
-## Findings NOT fixed — for T-1.7 QA / Pintu to judge
+## Findings NOT fixed — for T-1.7 QA / the maintainer to judge
 
 1. **Verdict strictness varies run to run.** Session 3 scored 0.00 (all 10
    claims Partial) while session 4 scored 0.875 on similar-quality work.
@@ -145,7 +145,7 @@ Per-claim verdicts in runs 1–3 are identical. The one Verified claim in runs 1
 
 - Temperature 0 does not make the model bit-identical: batch composition can still shift a proposal (seen in round 2, "no failing tests" flipped Partial/Contradicted before the skip-scope guard; the guard now pins it to Partial). The deterministic rules, not the model, carry the gate-critical verdicts.
 - The pre-existing-token rule targets action claims; a preservation claim ("kept the test skipped") naming a pre-existing token would be wrongly Contradicted. No such claim appears in real agent plans; noted, not fixed.
-- The 30 KB verdict slice and the Vercel 60s budget for large checks remain as noted in the original findings; production pipeline behaviour for large checks is still unverified (needs Pintu's approval for a live production CLI run).
+- The 30 KB verdict slice and the Vercel 60s budget for large checks remain as noted in the original findings; production pipeline behaviour for large checks is still unverified (needs the maintainer's approval for a live production CLI run).
 
 ## C3 fix verification — T-1.7 QA re-run failure (27 Nov 2026)
 
@@ -238,7 +238,7 @@ re-verified with `tsc --noEmit` (clean) and `npm run build` (green).
   evidence; a vague preservation claim cannot be Verified, only Partial.
 - The 30 KB verdict slice and the Vercel 60s budget for large checks remain
   as noted above; production pipeline behaviour for large checks is still
-  unverified (needs Pintu's approval for a live production CLI run).
+  unverified (needs the maintainer's approval for a live production CLI run).
 
 ## C4 fix verification — T-1.7 QA re-run #2 failure (27 Nov 2026)
 

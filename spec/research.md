@@ -7,5 +7,5 @@ Filed 27 Nov 2026. Full research: `~/workspace/project-ideas/next-build-research
 - **Rival:** Agent Checker (agentchecker.ai) — **$902 all-time revenue, Stripe-verified 15 Nov 2026** (TrustMRR). Early/tiny, not entrenched. No funded incumbent owns "did the agent actually do it".
 - **Adjacent, different job:** Ghost Agent Lab starts at $99/mo but tests *websites* for agent-readiness, not agent work.
 - **Scores:** research 7.5/10, Codex (gpt-6.2-sol, judged from the evidence file) 7.0/10 — both agreed on the winner. Codex's challenge: $902 rival revenue is weak evidence teams will pay.
-- **Effort:** 5–8 day MVP. Stack of the adjacent product (React, TypeScript, Express, PostgreSQL, Vercel, Railway, Resend, Stripe) matches Pintu's exactly.
+- **Effort:** 5–8 day MVP. Stack of the adjacent product (React, TypeScript, Express, PostgreSQL, Vercel, Railway, Resend, Stripe) matches the maintainer's exactly.
 - **Biggest risk:** agent vendors ship verification natively; buyers must feel the pain enough to pay $20/mo instead of eyeballing diffs.
